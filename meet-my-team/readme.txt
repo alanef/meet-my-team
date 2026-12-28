@@ -3,7 +3,7 @@ Contributors: Buooy, Fullworks
 Tags: meet my team,team,staff gallery,team members
 Donate link: https://ko-fi.com/wpalan
 Tested up to: 7.2
-Stable tag: 2.2.0
+Stable tag: 2.2.1
 Type: free
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
