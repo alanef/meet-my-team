@@ -1,4 +1,7 @@
 == Changelog ==
+= Unreleased =
+* Changed: tested up to WordPress 7.2
+
 = 2.2.0 =
 * Added: FAQ entry on how to report security bugs, through the Patchstack Vulnerability Disclosure Program.
 * Security: improved security

@@ -2,7 +2,7 @@
 Contributors: Buooy, Fullworks
 Tags: meet my team,team,staff gallery,team members
 Donate link: https://ko-fi.com/wpalan
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 2.2.0
 Type: free
 License: GPLv2 or later
